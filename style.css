@@ -4,3 +4,13 @@
     font-weight: normal;
     font-style: normal;
 }
+
+body {
+    /* Remove browser default styling */
+    margin: 0;
+
+
+    display: flex;
+    flex-direction: row;
+}
+
