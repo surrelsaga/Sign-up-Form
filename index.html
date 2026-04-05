@@ -20,16 +20,28 @@
 
         <div id="content">
 
-            <div>
+            <div id="service-text">
                 <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started</p>
-                <p>You <span id="italic-text">know</span> you want to</p>
+                <p>You <span style="font-style: italic;">know</span> you want to</p>
             </div>
 
-            <div id="form">
-
+            <div id="form-section">
+                <form action="#" method="post">
+                    <div>
+                        <input type="text" id="fname" name="fname"><br>
+                        <input type="email" id="email" name="email"><br>
+                        <input type="pwd" id="password" name="password"><br>
+                    </div>
+                    <div>
+                        <input type="text" id="lname" name="lname"><br>
+                        <input type="number" id="phone-num" name="phone-num"><br>
+                        <input type="pwd" id="confirm-pwd" name="confirm-pwd"><br>
+                    </div>
+                </form>
             </div>
 
             <button type="submit" id="submit-button">Create account</button>
+            <p>Already have an account? <span>Log in</span></p>
         </div>
     </body>
 </html>
