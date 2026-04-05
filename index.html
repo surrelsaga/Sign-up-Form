@@ -21,26 +21,45 @@
         <div id="content">
 
             <div id="service-text">
-                <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started</p>
-                <p>You <span style="font-style: italic;">know</span> you want to</p>
+                <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started.</p>
+                <p>You <span style="font-style: italic;">know</span> you want to.</p>
             </div>
 
             <div id="form-section">
-                <form action="#" method="post">
+                <p>Let's do this!</p>
+                <form id="form" action="#" method="post">
                     <div>
-                        <input type="text" id="fname" name="fname"><br>
-                        <input type="email" id="email" name="email"><br>
-                        <input type="pwd" id="password" name="password"><br>
+                        <div>
+                            <label for="fname">FIRST NAME</label><br>
+                            <input type="text" id="fname" name="fname" required><br>
+                        </div>
+                        <div>
+                            <label for="email">EMAIL</label><br>
+                            <input type="email" id="email" name="email" required><br>
+                        </div>
+                        <div>
+                            <label for="password">PASSWORD</label><br>
+                            <input type="password" id="password" name="password" required><br>
+                        </div>
                     </div>
                     <div>
-                        <input type="text" id="lname" name="lname"><br>
-                        <input type="number" id="phone-num" name="phone-num"><br>
-                        <input type="pwd" id="confirm-pwd" name="confirm-pwd"><br>
+                        <div>
+                            <label for="lname">LAST NAME</label><br>
+                            <input type="text" id="lname" name="lname" required><br>
+                        </div>
+                        <div>
+                            <label for="phone-num">PHONE NUMBER</label><br>
+                            <input type="number" id="phone-num" name="phone-num" required><br>
+                        </div>
+                        <div>
+                            <label for="confirm-pwd">CONFIRM PASSWORD</label><br>
+                            <input type="password" id="confirm-pwd" name="confirm-pwd" required><br>
+                        </div>
                     </div>
                 </form>
             </div>
 
-            <button type="submit" id="submit-button">Create account</button>
+            <button type="submit" id="submit-button" form="form">Create account</button>
             <p>Already have an account? <span>Log in</span></p>
         </div>
     </body>

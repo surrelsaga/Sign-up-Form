@@ -66,9 +66,63 @@ a, a:visited {
 }
 
 /* Styling for the content */
+#service-text {
+    font-size: 22px;
+    font-weight: bold;
+
+    box-sizing: border-box;
+    padding: 150px 180px 50px 40px;
+    background-color: rgb(249, 247, 247);
+}
+
 #form-section > form {
     display: flex;
+    gap: 80px;
+
+    padding: 0 0 50px 50px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+
 }
+
+#form-section > p {
+    font-size: 22px;
+    font-weight: bold;
+
+    padding-left: 50px;
+}
+
+#form-section > form > div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 14px;
+}
+
+input {
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #E5E7EB;
+    padding: 5px 8px;
+}
+
+input:user-invalid {
+    border-color: red;
+}
+
+input:user-valid {
+    border-color: blue;
+}
+
+input:focus {
+    border-color: blue;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
 
 
 
