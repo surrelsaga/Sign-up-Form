@@ -11,6 +11,25 @@ body {
 
 
     display: flex;
-    flex-direction: row;
 }
+
+/* Styling for the image */
+#image-container {
+    position: relative;
+}
+
+#copyright-text {
+    position: absolute;
+    left: 210px;
+    bottom: 15px;
+
+    color: white;
+    font-size: 14px;
+}
+
+a, a:visited {
+    color: white;
+}
+
+
 
