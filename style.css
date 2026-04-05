@@ -1,8 +1,17 @@
+/* Add external font for logo text */
 @font-face {
-    font-family: 'Norse';
-    src: url('https://www.joelcarrouche.com/fonts/norse#NaN') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+  font-family: "Norse";
+  src: url("https://db.onlinewebfonts.com/t/fd1ad3a0f95210975d2f5607501020b5.woff2") format("woff2"),
+       url("https://db.onlinewebfonts.com/t/fd1ad3a0f95210975d2f5607501020b5.woff") format("woff"),
+       url("https://db.onlinewebfonts.com/t/fd1ad3a0f95210975d2f5607501020b5.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Norse";
+  font-weight: 700;
+  src: url("https://db.onlinewebfonts.com/t/7d460b18433753a097e5bc2bad7c8dd9.woff2") format("woff2"),
+       url("https://db.onlinewebfonts.com/t/7d460b18433753a097e5bc2bad7c8dd9.woff") format("woff"),
+       url("https://db.onlinewebfonts.com/t/7d460b18433753a097e5bc2bad7c8dd9.ttf") format("truetype");
 }
 
 body {
@@ -16,6 +25,31 @@ body {
 /* Styling for the image */
 #image-container {
     position: relative;
+}
+
+#logo-section {
+    position: absolute;
+    display: flex;
+
+    background-color: rgba(0, 0, 0, 0.5);;
+    bottom: 600px;
+
+    box-sizing: border-box;
+    width: 640px;
+    padding: 20px 251px 20px 220px;
+
+}
+
+#logo-section > img {
+    height: 125px;
+}
+
+#logo-section > span {
+    font-family: 'Norse';
+    color: white;
+    padding-top: 30px;
+    font-size: 80px;
+    font-weight: 700;
 }
 
 #copyright-text {
