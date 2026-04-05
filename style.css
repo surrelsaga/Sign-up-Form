@@ -80,7 +80,7 @@ a, a:visited {
     gap: 80px;
 
     padding: 0 0 50px 50px;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
     box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
 
 }
@@ -120,6 +120,25 @@ input:user-valid {
 input:focus {
     border-color: blue;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button {
+    width: 180px;
+    font-size: 15px;
+    color: white;
+    background-color: #596D48;
+    cursor: pointer;
+
+    margin-left: 50px;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 0;
+}
+
+#content > p {
+    margin-left: 50px;
+    font-size: 18px;
 }
 
 
